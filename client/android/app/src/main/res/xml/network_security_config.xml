@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Сервер Atlantis работает в локальной сети по обычному HTTP.
+    Начиная с Android 9 незашифрованный трафик запрещён по умолчанию,
+    поэтому его нужно разрешить явно — иначе приложение не сможет
+    подключиться ни к эмулятору (10.0.2.2), ни к компьютеру в сети.
+
+    Если сервер когда-нибудь получит TLS-сертификат, этот файл
+    следует убрать вместе с android:usesCleartextTraffic в манифесте.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

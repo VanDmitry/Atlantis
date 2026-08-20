@@ -1,0 +1,39 @@
+# --- Rust ---
+/server/target/
+**/*.rs.bk
+
+# --- Flutter ---
+/client/.dart_tool/
+/client/.packages
+/client/build/
+/client/.flutter-plugins
+/client/.flutter-plugins-dependencies
+/client/android/.gradle/
+/client/android/app/build/
+/client/android/local.properties
+/client/ios/
+# pubspec.lock для приложения коммитится намеренно:
+# без него сборки не воспроизводимы.
+
+# --- Docker / данные ---
+docker-compose.override.yml
+/data/
+
+# --- Секреты ---
+.env
+!.env.example
+
+# --- ОС ---
+.DS_Store
+Thumbs.db
+
+# --- IDE ---
+.vscode/
+.idea/
+*.iml
+!/client/atlantis.iml
+*.swp
+*.swo
+
+# --- Служебное ---
+_to_delete/
