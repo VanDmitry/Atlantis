@@ -2,16 +2,16 @@ services:
   server:
     build: ./server
     ports:
-      # Порт 3000 и снаружи, и внутри — тот же, что записан в SPEC
+      # Порт 3300 и снаружи, и внутри — тот же, что записан в SPEC
       # и в адресе по умолчанию в клиенте.
-      - "3000:3000"
+      - "3300:3300"
     volumes:
       - uploads:/app/data/uploads
       - dbdata:/app/data/db
     environment:
       - DATABASE_URL=sqlite:/app/data/db/atlantis.db
       - UPLOAD_DIR=/app/data/uploads
-      - ADDR=0.0.0.0:3000
+      - ADDR=0.0.0.0:3300
       # Секрет берётся из файла .env рядом с этим docker-compose.yml.
       - JWT_SECRET=${JWT_SECRET:?скопируйте .env.example в .env и задайте JWT_SECRET}
       - MAX_UPLOAD_MB=${MAX_UPLOAD_MB:-25}

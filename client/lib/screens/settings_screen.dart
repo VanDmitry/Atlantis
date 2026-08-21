@@ -108,8 +108,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
             autocorrect: false,
             enableSuggestions: false,
             decoration: const InputDecoration(
-              hintText: 'http://192.168.1.100:3000',
-              helperText: 'Эмулятор: http://10.0.2.2:3000 · телефон: адрес компьютера в сети',
+              hintText: 'http://192.168.1.100:3300',
+              helperText: 'Эмулятор: http://10.0.2.2:3300 · телефон: адрес компьютера в сети',
               helperMaxLines: 3,
             ),
           ),

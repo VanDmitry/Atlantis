@@ -81,15 +81,15 @@ void main() {
 
   group('ApiConfig', () {
     test('нормализует введённый адрес', () {
-      expect(ApiConfig.normalizeUrl('192.168.1.10:3000'), 'http://192.168.1.10:3000');
-      expect(ApiConfig.normalizeUrl('  http://host:3000/  '), 'http://host:3000');
+      expect(ApiConfig.normalizeUrl('192.168.1.10:3300'), 'http://192.168.1.10:3300');
+      expect(ApiConfig.normalizeUrl('  http://host:3300/  '), 'http://host:3300');
       expect(ApiConfig.normalizeUrl('https://host'), 'https://host');
       expect(ApiConfig.normalizeUrl(''), ApiConfig.defaultBaseUrl);
     });
 
     test('адрес WebSocket выводится из адреса сервера', () {
       final api = ApiConfig();
-      expect(api.wsUrl, 'ws://10.0.2.2:3000/ws');
+      expect(api.wsUrl, 'ws://10.0.2.2:3300/ws');
     });
   });
 }

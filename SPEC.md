@@ -55,7 +55,7 @@
 
 ## Настройки клиента
 
-Приложение должно позволять задавать IP-адрес сервера из экрана настроек и сохранять его в SharedPreferences. По умолчанию: `http://10.0.2.2:3000` (эмулятор) / `http://192.168.x.x:3000` (физическое устройство).
+Приложение должно позволять задавать IP-адрес сервера из экрана настроек и сохранять его в SharedPreferences. По умолчанию: `http://10.0.2.2:3300` (эмулятор) / `http://192.168.x.x:3300` (физическое устройство).
 
 ---
 
@@ -226,14 +226,14 @@ services:
   server:
     build: ./server
     ports:
-      - "3000:3000"
+      - "3300:3300"
     volumes:
       - uploads:/app/data/uploads
       - dbdata:/app/data/db
     environment:
       - DATABASE_URL=sqlite:/app/data/db/atlantis.db
       - UPLOAD_DIR=/app/data/uploads
-      - ADDR=0.0.0.0:3000
+      - ADDR=0.0.0.0:3300
       - JWT_SECRET=${JWT_SECRET:?скопируйте .env.example в .env}
       - MAX_UPLOAD_MB=${MAX_UPLOAD_MB:-25}
     restart: unless-stopped

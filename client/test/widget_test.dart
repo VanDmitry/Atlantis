@@ -29,6 +29,6 @@ void main() {
 
     // Кнопка настройки адреса сервера должна быть доступна до входа.
     expect(find.byIcon(Icons.dns), findsWidgets);
-    expect(find.textContaining('Сервер: http://10.0.2.2:3000'), findsOneWidget);
+    expect(find.textContaining('Сервер: http://10.0.2.2:3300'), findsOneWidget);
   });
 }

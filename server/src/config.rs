@@ -47,7 +47,7 @@ impl Config {
                 .unwrap_or_else(|_| "sqlite:data/db/atlantis.db".into()),
             jwt_secret,
             upload_dir: env::var("UPLOAD_DIR").unwrap_or_else(|_| "data/uploads".into()),
-            addr: env::var("ADDR").unwrap_or_else(|_| "0.0.0.0:3000".into()),
+            addr: env::var("ADDR").unwrap_or_else(|_| "0.0.0.0:3300".into()),
             max_upload_bytes: max_upload_mb * 1024 * 1024,
             token_ttl_days,
         }

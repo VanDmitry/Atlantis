@@ -42,11 +42,11 @@ RUN mkdir -p /app/data/uploads /app/data/db && chown -R atlantis:atlantis /app
 
 ENV DATABASE_URL=sqlite:/app/data/db/atlantis.db \
     UPLOAD_DIR=/app/data/uploads \
-    ADDR=0.0.0.0:3000
+    ADDR=0.0.0.0:3300
 
 # JWT_SECRET намеренно не задан в образе — он приходит из окружения.
 
 USER atlantis
-EXPOSE 3000
+EXPOSE 3300
 
 CMD ["atlantis-server"]

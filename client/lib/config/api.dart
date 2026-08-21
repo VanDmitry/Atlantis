@@ -11,7 +11,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// и сохраняется между запусками.
 class ApiConfig extends ChangeNotifier {
   /// 10.0.2.2 — это «хост-машина» с точки зрения эмулятора Android.
-  static const String defaultBaseUrl = 'http://10.0.2.2:3000';
+  static const String defaultBaseUrl = 'http://10.0.2.2:3300';
   static const String _prefsKey = 'server_url';
   static const Duration timeout = Duration(seconds: 15);
 
